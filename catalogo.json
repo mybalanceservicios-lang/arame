@@ -983,9 +983,9 @@
   },
   "promos": {
     "total": {
-      "activa": false,
-      "porcentaje": 0,
-      "minimo": 0,
+      "activa": true,
+      "porcentaje": 20,
+      "minimo": 100000,
       "texto": "20% OFF EN TU PRIMER PEDIDO"
     }
   }
