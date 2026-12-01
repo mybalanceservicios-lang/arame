@@ -34,7 +34,6 @@
       "foto": "fotos/hummus-mediano.jpg",
       "disponible": true,
       "destacado": true,
-      "descuento": 0,
       "mesa": true,
       "mesaOrden": 0
     },
@@ -51,7 +50,6 @@
       "disponible": true,
       "stock": null,
       "destacado": false,
-      "descuento": 0,
       "mesa": true,
       "mesaOrden": 1
     },
@@ -82,8 +80,7 @@
       "disponible": true,
       "stock": null,
       "destacado": false,
-      "mesa": true,
-      "descuento": 0
+      "mesa": true
     },
     {
       "id": "hummus-remolacha",
@@ -266,7 +263,6 @@
       "disponible": true,
       "stock": null,
       "destacado": true,
-      "descuento": 0,
       "mesa": true,
       "mesaOrden": 3
     },
@@ -306,8 +302,7 @@
       "foto": "fotos/pasha-boreg-x2.jpg",
       "disponible": true,
       "stock": null,
-      "destacado": true,
-      "descuento": 0
+      "destacado": true
     },
     {
       "id": "pasha-boreg-x4",
@@ -370,8 +365,7 @@
       "disponible": true,
       "stock": null,
       "destacado": false,
-      "mesa": true,
-      "descuento": 0
+      "mesa": true
     },
     {
       "id": "berek-carne-x6",
@@ -421,8 +415,7 @@
       "foto": "fotos/fatay-x6.jpg",
       "disponible": true,
       "stock": null,
-      "destacado": true,
-      "descuento": 0
+      "destacado": true
     },
     {
       "id": "lehmeyun-x6",
@@ -987,5 +980,13 @@
     ],
     "intervalo": 30,
     "anticipacion": 60
+  },
+  "promos": {
+    "total": {
+      "activa": false,
+      "porcentaje": 0,
+      "minimo": 0,
+      "texto": "20% OFF EN TU PRIMER PEDIDO"
+    }
   }
 }
