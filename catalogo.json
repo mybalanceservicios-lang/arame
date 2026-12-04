@@ -983,10 +983,10 @@
   },
   "promos": {
     "total": {
-      "activa": true,
-      "porcentaje": 20,
+      "activa": false,
+      "porcentaje": 0,
       "minimo": 100000,
-      "texto": "20% OFF EN TU PRIMER PEDIDO"
+      "texto": "ENVIO GRATIS EN TU PRIMER PEDIDO !"
     }
   }
 }
